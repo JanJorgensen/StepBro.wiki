@@ -4,6 +4,19 @@
 
 ## TestFramework
 
+The TestFramework.sbs file contains various models for executing testlists, such as InfiniteTest, FormalTest, and DirectTest.
+
+The InfiniteTest will run a testlist in a loop forever while it passes.
+This is useful for long-term testing, to test that a program does not fail randomly once every 100 times or after a certain amount of time or similar.
+
+The FormalTest will run a testlist and generate a test report and test summary during the execution of the testlist.
+This is useful for when you want to create a test report for CI or for when you want to release software.
+
+The DirectTest will run a testlist directly and will not generate anything.
+This is useful for quick testing where a formal test report is not needed.
+
+### Explanation of TestFramework.sbs
+
 <todo>
 
 ## StepBro Station Properties
