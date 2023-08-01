@@ -52,7 +52,10 @@ devices:
 
 
 At the top-level we define "devices" to be a set of devices, where in the example we have two devices.
+
 We have a Device01, which is of the devicetype CommPort (i.e. COM Port), has two aliases that can be used, as well as Device01, in a StepBro script file.
 It uses the portname "COM4", and has a baudrate of 9600.
+
 The portname is different for each device and is different on each computer, so it would need to be checked on a case by case basis. This is also why this file is useful, as we would otherwise have to manually change a part of the StepBro script file if we want to use the device that is connected to each computer.
+
 Then we have a Device02 that contains the same information, with different aliases and a different portname.
