@@ -1,5 +1,8 @@
 # Overview
 
+There are various components to the StepBro framework:
+* TestFramework file
+* Stepbro Station Properties configuration file
 <todo>
 
 ## TestFramework
