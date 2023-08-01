@@ -59,3 +59,23 @@ It uses the portname "COM4", and has a baudrate of 9600.
 The portname is different for each device and is different on each computer, so it would need to be checked on a case by case basis. This is also why this file is useful, as we would otherwise have to manually change a part of the StepBro script file if we want to use the device that is connected to each computer.
 
 Then we have a Device02 that contains the same information, with different aliases and a different portname.
+
+```
+public SerialPort portDevice01 = SerialPort()
+{
+    Device = Device01,
+    StopBits = One
+}
+
+public HarnessConnection device01Connection = SerialTestConnection()
+{ 
+    Stream = portDevice01, 
+    CommandResponseTimeout = 2s
+}
+```
+
+Above we can see an example of how to utilize a device defined in the StepBro Station Properties file.
+
+In the definition for portDevice01, we say "Device = Device01", this tells StepBro that we want to use the device called "Device01" from the StepBro Station Properties file.
+
+StepBro uses that information to figure out what type of device it is, what COM port to use, and what baudrate to use, this means that we do not need to change it every time we want to use the script on a different computer, we can use the exact same script on multiple computers even if their COM ports are different.
