@@ -30,4 +30,24 @@ The StepBro Station Properties file should be added as a System Variable, with t
 
 ### Example
 
-<todo>
+```
+devices:
+{
+    Device01:
+    {
+        devicetype: CommPort,
+        aliases: [FirstDevice, MainDevice],
+        portname: "COM4",
+        baudrate: 9600
+    },
+    Device02:
+    {
+        devicetype: CommPort,
+        aliases: [SecondDevice, SecondaryDevice],
+        portname: "COM5",
+        baudrate: 9600
+    }
+}
+```
+
+<todo explain>
