@@ -1,13 +1,47 @@
 # Overview
 
 There are various components to the StepBro framework:
-* TestFramework file
+* TestFramework.sbs script file
 * Stepbro Station Properties configuration file
-<todo>
+
 
 ## TestFramework
 
-The TestFramework.sbs file contains various models for executing testlists, such as InfiniteTest, FormalTest, and DirectTest.
+The TestFramework.sbs script file is a framework for structured test projects. The main contents are:
+* **TestCase** procedure
+* **TestSuite** testlist
+* **Action** procedure
+
+### TestCase
+
+This procedure can be used as the base procedure for all test case procedures in a test project.
+
+The TestCase procedure has the `FreeParameters` property set, to make it possible to create test case procedures that has parameters, and the procedures does not have to have the same parameters. 
+
+#### Partners
+The procedure has several partners defined. 
+* Callback partners
+  * **Setup**, which will be called just before the TestCase procedure in _formal_ tests.
+  * **Cleanup**, which will be called just after the TestCase procedure in _formal_ tests.
+  * **PreTest**, which will be called at first in all the TestCase execution partners, to prepare for the execution and check any preconditions.
+* Execution partners
+  * **TestUntilFail**<br>The default procedure for this partner is the `TestCaseTestUntilFail` procedure.<br>This partner will first call the _PreTest_ partner, and then call the TestCase procedure itself in a loop infinitely until a failure occurs.
+  * **TestFormal**<br>The default procedure for this partner is the `TestCaseFormalTest` procedure.<br>This partner will:
+    1. call the _PreTest_ partner
+    2. call the _Setup_ partner 
+    3. call the TestCase procedure 
+    4. call the _Cleanup_ partner
+  * **TestFormalUntilFail**<br>The default procedure for this partner is the `TestCaseFormalTestUntilFail` procedure.<br>This partner will first call the _PreTest_ partner, and then call the _Setup_ partner, the TestCase procedure and the _Cleanup_ partner in a loop infinitely until a failure occurs.
+
+### TestSuite
+
+
+### Action
+
+
+
+
+file contains two  various models for executing testlists, such as InfiniteTest, FormalTest, and DirectTest.
 
 The InfiniteTest will run a testlist in a loop forever while it passes.
 This is useful for long-term testing, to test that a program does not fail randomly once every 100 times or after a certain amount of time or similar.
@@ -17,10 +51,6 @@ This is useful for when you want to create a test report for CI or for when you 
 
 The DirectTest will run a testlist directly and will not generate anything.
 This is useful for quick testing where a formal test report is not needed.
-
-### Explanation of TestFramework.sbs
-
-<todo>
 
 ## StepBro Station Properties
 
