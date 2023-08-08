@@ -10,7 +10,7 @@
 | --lf            | Format of the printed execution log. Specify the name of the log entry converter addon to use. (AzureLog, Console, or SimpleCleartext) | When used, the execution log will be printed, and the 'trace' option is not necessary |
 | -d, --debug     | Sets StepBro to debugging mode.                                                       |                                      |
 | -e, --execute   | File element (procedure or test suite) to execute.                                    |                                      |
-| -m, --model     | Model procedure to handle the execution of the target element.                        | Look at TestFramework.sbs for models |
+| -m, --model     | Model procedure (partner) to handle the execution of the target element.              | Look at TestFramework.sbs for models |
 | -a, --arguments |                                                                                       |                                      |
 | --help          | Display this help screen.                                                             |                                      |
 | --version       | Display version information.                                                          |                                      |
