@@ -1,43 +1,87 @@
 # Introduction
 
-Consider reading the [cheat sheet](https://github.com/JanJorgensen/StepBro/blob/master/additional/StepBro%20Cheet%20Sheet.md) for a quick overview of the syntax.
+Consider reading the [cheat sheet](https://github.com/JanJorgensen/StepBro/blob/master/additional/StepBro%20Cheet%20Sheet.md) for a quick overview of the script file syntax.
 
-## Using
+This chapter will describe the anatomy of a StepBro scripting file.
 
-The "using" statement can be used to include other files in a script file.
+# Usings
 
+In StepBro, the using keyword can be used in different ways. Each usage is described in the following chapters.
+
+## Using other script file.
+The _using_ statement can be used to include another file in a script file.
+It is possible to either:
+* specify the name and location of the other script file, or
+* specify the namespace of the other script file, making StepBro search for a file with the same name plus the script file extension (.sbs).
+
+Examples:
 ```
-using @"TestFramework.sbs";
+using @"..\scripts\TestFramework.sbs";
+using "algorithms.sbs";
+using LibraryProcedures;
 ```
 
-The above example includes the TestFramework.sbs file in the current file.
+## Using .NET namespace
 
-## Testlist
+When using built-in or addon code modules, the namespace for the .NET types to use can be specified with a _using_. This is equivalent to a _using_ in C#.
 
-A testlist is a list of test cases that are executed with a model (for example the model FormalTest or DirectTest).
 
+## Using a .NET generic data type.
+
+# Data Types
+
+
+
+# Procedures
+
+Procedures are the central elements of StepBro scripts. Like in other structured programming languages, procedures implements the actions to be done by the script, and they can call other procedures. Procedures optionally have parameters and an optional return value, making it possible to specify the input data and to return data out of a procedure.
+
+The documentation for procedures can be found [here](https://github.com/JanJorgensen/StepBro/wiki/Procedures).
+
+# Testlists
+
+A _testlist_ is a named list of file elements. The _testlist_ is typically used to implement test suites in a formal test setup.
+
+The syntax is:
 ```
-testlist ExampleList
+testlist <name> : <base>
 {
-    * TestCase01
-    * TestCase02
+    * <element>(<arguments>)
+    ...
 }
 ```
 
-The above testlist can be executed with, for example, the CLI command `stepbro.exe STEPBRO_FILE_NAME --execute ExampleList --model DirectTest`.
+The _base_ of the _testlist_ is optional.<br>
+Each entry is a reference to a file element; a _procedure_ or another _testlist_. <br>
+The _arguments_ on each entry are optional. <br>
+The _testlist_ can contain any number of entries.
 
-The TestCases need to be implemented before it will parse, however if the TestCases are implemented, the above command executes the list.
-
-## Testcase
-
-A test case is a procedure that inherits TestCase from TestFramework.sbs.
-
+Example:
 ```
-procedure void TestCase01() : TestCase
+testlist AllTests : TestSuite
 {
-    step "First step";
-        log("First step executed!");
+    * SmokeTests
+    * TemperatureTest
+    * MotorTest
+    * BluetoothTest
 }
 ```
 
-The above example shows a simple test case where a step called "First step" is executed, which logs the "First step executed!" string.
+# Privacy of file element access
+
+File elements are by default public, and can therefor be used from other files and from other namespaces.
+
+That can be changed by using:
+* _private_ <br> This will make the element inaccessible from outside the file or namespace of that element.
+* _protected_ <br> This will make the element inaccessible from other namespaces.
+
+Example:
+```
+private procedure ResetAllData()
+{
+    data.Clear();
+    data.Initialize();
+}
+```
+
+A file element can also explicitly be specified as _public_, to make it evident that it actually is public.
