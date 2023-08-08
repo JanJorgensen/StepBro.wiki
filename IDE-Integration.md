@@ -1,4 +1,4 @@
-# Syntax Highlighting
+# Visual Studio Code
 
 Currently there exists a syntax highlighting extension for Visual Studio Code, it is still under development, but it can be found [here](https://github.com/JanJorgensen/StepBro/tree/master/additional).
 
