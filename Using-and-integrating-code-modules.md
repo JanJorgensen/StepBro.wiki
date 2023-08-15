@@ -46,3 +46,32 @@ The StepBro.Core.Logging.ILogger interface can be used by objects to use the gen
 
 The StepBro.Core.Execution.ICallContext 
 
+### The ISettableFromPropertyBlock interface
+
+The _StepBro.Core.Data.ISettableFromPropertyBlock_ interface can be used on a class, to enable the StepBro parser to set any custom data for a value object in a script variable.
+
+In this example, the InstrumentController class uses this interface.
+```
+public class InstrumentController : StepBro.Core.Data.ISettableFromPropertyBlock
+{
+    public void Setup(StepBro.Core.Logging.ILogger logger, StepBro.Core.Data.PropertyBlock data)
+    {
+        ....
+    }
+    public TimeSpan Timeout { get; set; }
+}
+```
+
+In a script, the above example class can be set like this:
+
+```
+InstrumentController myController = InstrumentController()
+{
+   Timeout: 10s,                              // This matches with the Timeout property on the object.
+   TheExtraData:  { m1: true, m2: Jepper }    // This data will be passed to the Setup method.
+}
+```
+
+All the data fields that does not match a property on the class, will be passed to the _ISettableFromPropertyBlock.Setup_ method.
+
+The Setup method should scan the handed data, and use the _LogError_ method of the passed _logger_ parameter, to report it, if there are any fields in the data, that does not match the expected/compatible format, type or range.
