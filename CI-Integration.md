@@ -4,7 +4,7 @@ When using StepBro together with a CI service, the "--exitcode" CLI option shoul
 
 # Azure DevOps
 
-For Azure DevOps specifically, a log format has been created, which can be used with the CLI option "--lf", specifically "--lf AzureLog". 
+For Azure DevOps specifically, a log format has been created, which can be used with the CLI option "--format", specifically "--format AzureLog". 
 This makes the output from the tests to the console utilize [Azure Devops logging commands](https://learn.microsoft.com/en-us/azure/devops/pipelines/scripts/logging-commands?view=azure-devops&tabs=bash), making it easier to get an overview in the Azure DevOps logs.
 
 # Github Actions
