@@ -197,7 +197,7 @@ That can be changed by using:
 
 Example:
 ```
-private procedure ResetAllData()
+private procedure void ResetAllData()
 {
     data.Clear();
     data.Initialize();
