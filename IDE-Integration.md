@@ -4,8 +4,12 @@ Currently there exists a syntax highlighting extension for Visual Studio Code, i
 
 ## Installation
 
-Copy the stepbro-syntax-highlighting folder (Found under StepBro/additional/ or under [releases](https://github.com/JanJorgensen/StepBro/releases) as an asset since v0.2.17) into the .vscode extensions folder.
-
-The .vscode extensions folder can typically be found under C:/Users/USERNAME/.vscode/extensions/. If the extensions folder does not exist, create it and then put the stepbro-syntax-highlighting folder in there.
-
-Afterwards, restart VSCode, and then StepBro scripts (.sbs files) should have syntax highlighting.
+1. Download the .vsix file from the latest [releases](https://github.com/JanJorgensen/StepBro/releases)
+2. Open VS Code
+3. Go into Extensions in the sidebar
+4. Press the 3 dots at the top of the Extensions sidebar
+5. Press Install from VSIX...
+6. Find the downloaded .vsix file
+7. Double click on it
+8. Reload VS Code
+9. You should now have syntax highlighting enabled for .sbs files
