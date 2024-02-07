@@ -4,7 +4,7 @@ Currently there exists a syntax highlighting extension for Visual Studio Code, i
 
 ## Installation
 
-1. Download the .vsix file from the latest [release](https://github.com/JanJorgensen/StepBro/releases)
+1. Download the .vsix file from the latest [release](https://github.com/JanJorgensen/StepBro/releases) (It is under the “Assets” part of the release)
 2. Open VS Code
 3. Go into Extensions in the sidebar
 4. Press the 3 dots at the top of the Extensions sidebar
