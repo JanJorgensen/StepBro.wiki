@@ -23,7 +23,7 @@ When using stepbro.exe to execute a script, the following will happen:
 | -t, --trace     | Prints execution log to the console. (Deprecated use -l or --log instead)             | Defaults to false                    |
 | -l, --log       | Prints execution log to the console.                                                  | Defaults to false                    |
 | --save_log      | Saves the entire execution log in a text file in the specified folder.                |                                      |
-| --save_report   | Saves the generated execution/test report(s) in a text file in the specified folder.  |                                      |
+| --save_report   | Saves the generated execution/test report(s) in the specified text file.              |                                      |
 | --print_report  | Prints the generated execution/test report in the text format selected by the 'format' option. | Defaults to false           |
 | --format        | Format of the console output. (AzureLog, Console, HTML, or SimpleCleartext)           | When used, the execution log will be printed, and the 'trace' option is not necessary, defaults to Console |
 | --logfileformat | Format of created execution log files.                                                |                                      |
