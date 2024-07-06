@@ -182,7 +182,10 @@ testlist AllTests : TestSuite
 {
     * SmokeTests
     * TemperatureTest
-    * MotorTest
+    * MotorTest(motor: 0, ramp: 75ms)
+    * MotorTest(motor: 0, ramp: 500ms)
+    * MotorTest(motor: 1, ramp: 75ms)
+    * MotorTest(motor: 1, ramp: 500ms)
     * BluetoothTest
 }
 ```
