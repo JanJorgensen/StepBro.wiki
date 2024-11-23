@@ -80,7 +80,7 @@ These types are generally used exactly as in C#, but some values are specified i
 
 ### The _verdict_ type
 
-The _verdict_ enum is used to indicate the basic result of a test operation. The underlying .NET type is _StepBro.Code.Data.Verdict_. <br>
+The _verdict_ enum is used to indicate the basic result of a test operation. The underlying .NET type is _StepBro.Core.Data.Verdict_. <br>
 The values of the enum all have (except one) a short script keyword.
 
 | **Value**    | .NET                 | **Description**                                                |
