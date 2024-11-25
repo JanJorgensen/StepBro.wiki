@@ -30,7 +30,6 @@ When using stepbro.exe to execute a script, the following will happen:
 | -w, --wait      | Awaits key press before terminating.                                                  | Defaults to false                    |
 | --repeat_parsing | Repeatedly parsing top file and the dependancy files whenever a file changes.        | Defaults to false                    |
 | --exitcode      | Application exit code option (Normal, ReturnValue, Verdict or SubVerdict).            | Defaults to Normal                   |
-| --sidekick      | Opens a sidekick window for interactive command input and script execution.           | Defaults to false                    |
 | --no_attach     | Only usable with --sidekick. Makes sidekick not attach to console, useful if running with a non-supported terminal such as Win11 Terminal or VSCode. | Defaults to false                    |
 | -d, --debug     | Sets StepBro to debugging mode.                                                       |                                      |
 | -e, --execute   | File element (procedure or test suite) to execute.                                    |                                      |
