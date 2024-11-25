@@ -1,6 +1,7 @@
   * [Home](https://github.com/JanJorgensen/StepBro/wiki/Home)
   * Getting Started
     * [Quick Guide](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Quick-Guide)
+    * [Cheat Sheet](https://github.com/JanJorgensen/StepBro/blob/master/additional/StepBro%20Cheet%20Sheet.md)
   * System Components
     * [Console application - stepbro.exe](https://github.com/JanJorgensen/StepBro/wiki/stepbro.exe-%E2%80%90-the-console-application)
     * [IDE Integration](https://github.com/JanJorgensen/StepBro/wiki/IDE-Integration)
