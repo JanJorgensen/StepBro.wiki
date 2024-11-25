@@ -4,7 +4,7 @@
     * [Cheat Sheet](https://github.com/JanJorgensen/StepBro/blob/master/additional/StepBro%20Cheat%20Sheet.md)
   * System Components
     * [Console application - stepbro.exe](https://github.com/JanJorgensen/StepBro/wiki/stepbro.exe-%E2%80%90-the-console-application)
-    * [Workbench application - StepBro.Workbench.exe](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Workbench)
+    * [Workbench application](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Workbench)
       * [Custom Toolbars](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Workbench#toolbars)
     * [IDE Integration](https://github.com/JanJorgensen/StepBro/wiki/IDE-Integration)
   * The Scripting Language
