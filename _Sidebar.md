@@ -7,7 +7,10 @@
     * [Workbench application](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Workbench)
       * [Custom Toolbars](https://github.com/JanJorgensen/StepBro/wiki/StepBro-Workbench#toolbars)
     * [IDE Integration](https://github.com/JanJorgensen/StepBro/wiki/IDE-Integration)
+  * Usage
+    * [Test Execution](https://github.com/JanJorgensen/StepBro/wiki/Test-Execution)
+  * The System
+    * [Files](https://github.com/JanJorgensen/StepBro/wiki/StepBro-files)
   * The Scripting Language
     * [Procedures](https://github.com/JanJorgensen/StepBro/wiki/Procedures)
     * [Test Lists](https://github.com/JanJorgensen/StepBro/wiki/Testlist)
-  * [Test Execution](https://github.com/JanJorgensen/StepBro/wiki/Test-Execution)
