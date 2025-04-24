@@ -14,3 +14,4 @@
   * The Scripting Language
     * [Procedures](https://github.com/JanJorgensen/StepBro/wiki/Procedures)
     * [Test Lists](https://github.com/JanJorgensen/StepBro/wiki/Testlist)
+    * [Configuration (and constant) values](https://github.com/JanJorgensen/StepBro/wiki/Script-configuration-values)
