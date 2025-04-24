@@ -86,9 +86,16 @@ These types are generally used exactly as in C#, but some values are specified i
 | int, integer    | 64-bit signed integer value.                                        | System.Int64 (**NOT** an Int32 !!) |
 | decimal, double | Floating point decimal value.                                       | System.Double                      |
 | string          | Text, as a sequence of UTF-16 characters.                           | System.String                      |
+| filepath        | A string used to specify a file path, optionally using "shortcuts". | StepBro.Core.File.FilePath         |
 | verdict         | Enumeration of test verdict values.                                 | StepBro.Core.Data.Verdict          |
 | datetime        | Represents an instant in time, expressed as a date and time of day. | System.DateTime                    |
 | timespan        | Represents a time interval.                                         | System.TimeSpan                    |
+
+### The _filepath_ type
+
+A _filepath_ variable can be thought of as a specially handled string.<br>
+The value of a _filepath_ variable, constant or configuration value will be evaluated, and resolved into an absolute file path string. That means that specifying its value using a relative path or using a _shortcut_ will result in a resolved absolute path.<br>
+More about this [here](https://github.com/JanJorgensen/StepBro/wiki/The-filepath-data-type).
 
 ### The _verdict_ type
 
